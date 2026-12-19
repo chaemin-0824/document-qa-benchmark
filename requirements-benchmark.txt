@@ -1,0 +1,21 @@
+# Optional dependencies for new runs. Offline scoring uses only Python.
+# Install the torch and torchvision wheels appropriate for your GPU first.
+
+# Core
+datasets>=2.18
+Pillow>=10.1
+numpy>=1.26
+rank_bm25>=0.2.2
+fsspec<=2026.2.0
+requests>=2.31
+
+# Generator: Qwen2-VL-7B + bitsandbytes NF4
+torch>=2.6
+torchvision>=0.21
+transformers>=4.51,<4.52
+qwen-vl-utils>=0.0.8
+accelerate>=0.34
+bitsandbytes>=0.43
+
+# Optional generator backend: GPT-4o
+openai>=1.30
